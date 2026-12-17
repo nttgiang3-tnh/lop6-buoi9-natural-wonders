@@ -130,6 +130,16 @@ input.write:focus{outline:none;border-color:var(--blue)}
 .nav-btn:disabled{opacity:.4}
 #navbar .spacer{flex:1}
 </style>
+<style id="cardImgFix20261217">
+/* Card images: show whole character, no cropped heads; text wraps inside frame */
+.fcFront,.titleImg{background:#fff7e8!important}
+.fcFront img,.titleImg img,.warmBack img,.slot img,.tile img,.flash-img,.cover-img{object-fit:contain!important;background:#fff7e8!important}
+.cover-img{height:auto!important;max-height:52vh!important}
+.fcHint{box-sizing:border-box!important;max-width:100%!important;white-space:normal!important;overflow-wrap:break-word!important;font-size:clamp(16px,2vw,24px)!important;padding:12px 18px!important}
+.flash-clue,.warmFront .txt,.warmBack .ask,.fcDef,.fcEx{max-width:100%;overflow-wrap:break-word;white-space:normal}
+img{max-width:100%}
+@media(max-width:640px){.fcHint{font-size:16px!important;padding:10px 12px!important}}
+</style>
 </head>
 <body>
 <div id="topbar"><span class="unit">Unit 5 · Natural Wonders of Viet Nam</span><span>— Natural Wonders</span><span class="spacer"></span><span id="slideCounter"></span></div>
